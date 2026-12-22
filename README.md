@@ -72,6 +72,7 @@
 | [Radio Garden](https://radio.garden/) | 探索世界各地广播电台 |
 | [WindowSwap](https://www.window-swap.com/) | 欣赏世界各地的窗外风景 |
 | [Shadertoy](https://www.shadertoy.com/) | GPU Shader 视觉实验 |
+| [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) | 暂停雷雨动画，查看绘制闪电的代码（动画需 WebGPU，含闪光） |
 | [Wayback Machine](https://web.archive.org/) | 探索互联网历史档案 |
 
 ## 小众网站发现
